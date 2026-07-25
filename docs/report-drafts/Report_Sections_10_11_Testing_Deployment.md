@@ -1,8 +1,6 @@
-# Final Report: Draft Sections (Testing & Deployment)
+# Final Report: Sections (Testing & Deployment)
 
-> **Status:** Draft for review. Section numbers follow the proposed report outline
-> (Testing = Section 10, Deployment = Section 11) and may change once the outline
-> is approved by the project lead. To be merged into the final report document.
+> **Status:** Reviewed and confirmed by the team.
 
 ---
 

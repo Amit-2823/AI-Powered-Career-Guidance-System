@@ -1,13 +1,7 @@
-# Final Report: Draft Section 9 (Career Guidance & Roadmap Generation Module)
+# Final Report: Section 9 (Career Guidance & Roadmap Generation Module)
 
-> Status: Draft for review. Author: Ritik Gupta (Career Guidance & Roadmap Generation).
-> Two notes: (1) Section 9.6 generalizes the personal reason Ritik gave for a scope
-> change, out of respect for privacy. He can confirm the wording is acceptable,
-> or provide different phrasing if preferred. (2) Section 9.4's description of
-> the two CSV files was corrected after independently verifying their actual
-> structure (1,000 rows each, one per synthetic student, rather than a small
-> per-career lookup table as originally assumed); this also surfaced a minor,
-> documented simplification in how the live app selects a reference row.
+> **Status:** Reviewed and confirmed by the team, including by Ritik Gupta. Author:
+> Ritik Gupta (Career Guidance & Roadmap Generation).
 
 ---
 

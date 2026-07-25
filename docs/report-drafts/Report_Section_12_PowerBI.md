@@ -1,10 +1,8 @@
-# Final Report: Draft Section 12 (Supplementary Power BI Visualization)
+# Final Report: Section 12 (Supplementary Power BI Visualization)
 
-> Status: Draft for review. This is a supplementary, optional section (per the
-> mentor's suggestion), built from the CSV datasets in `data/`. Adapted from
-> the original Power BI report for consistency with the rest of the document
-> (em-dashes removed, phrasing lightly adjusted); the technical content,
-> methodology, and insights are unchanged.
+> **Status:** Reviewed and confirmed by the team. This is a supplementary,
+> optional section (per the mentor's suggestion), built from the CSV datasets
+> in `data/`.
 
 ---
 
