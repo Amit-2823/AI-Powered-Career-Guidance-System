@@ -1,7 +1,6 @@
-# Final Report: Draft Section 4 (Literature Review)
+# Final Report: Section 4 (Literature Review)
 
-> **Status:** Draft for review. Author: Sama Jyothika (Research & Literature Review).
-> One terminology-alignment note at the end (see "Editorial Note").
+> **Status:** Reviewed and confirmed by the team. Author: Sama Jyothika (Research & Literature Review).
 
 ---
 
@@ -83,4 +82,4 @@ The distinguishing feature of the project is the conversion of a career recommen
 
 ---
 
-> **Editorial note for report assembly:** This review positions the project's distinguishing contribution as a "Role and Responsibility Matrix." The deployed application implements this concept through its Skill Gap Analysis, Learning Roadmap, and AI Career Guidance sections (current skills vs. required skills, gap percentage, recommended courses, learning path, and milestones) rather than through a single UI element explicitly labeled "Role and Responsibility Matrix." When drafting the System Design / Architecture section, it is worth explicitly stating that these existing features together implement the Role and Responsibility Matrix concept from this literature review, so the report reads as one consistent system rather than two separately described ideas.
+> **Note:** This review positions the project's distinguishing contribution as a "Role and Responsibility Matrix." The deployed application implements this concept through its Skill Gap Analysis, Learning Roadmap, and AI Career Guidance sections (current skills vs. required skills, gap percentage, recommended courses, learning path, and milestones) rather than through a single UI element explicitly labeled "Role and Responsibility Matrix." When drafting the System Design / Architecture section, it is worth explicitly stating that these existing features together implement the Role and Responsibility Matrix concept from this literature review, so the report reads as one consistent system rather than two separately described ideas.

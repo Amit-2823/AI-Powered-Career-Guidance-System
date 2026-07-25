@@ -1,9 +1,8 @@
-# Final Report: Draft Section 7 (ML Recommendation Engine)
+# Final Report: Section 7 (ML Recommendation Engine)
 
-> Status: Draft for review. Author: Bhupathi Likhitha (Project Lead, ML Recommendation Engine).
-> This section combines Likhitha's official model comparison write-up with the
-> training script and its output (`notebooks/IntProjectISI.ipynb`). The two
-> independently match exactly, confirming the results below.
+> **Status:** Reviewed and confirmed by the team. Author: Bhupathi Likhitha (Project
+> Lead, ML Recommendation Engine). Combines Likhitha's official model comparison
+> write-up with the training script and its output (`notebooks/IntProjectISI.ipynb`).
 
 ---
 
@@ -68,4 +67,4 @@ The training script and its output are available in the repository at `notebooks
 
 ---
 
-> **Editorial note for report assembly:** This section resolves the open question noted in Section 6.2 about a mismatch between the preprocessing stage's feature set and the final model's feature set. The training script confirms the final model uses exactly the 22 features and 3 categorical encoders described here, matching `predictor.py` exactly (Section 6.2 has been updated to reflect this as confirmed). The model comparison numbers and reasoning in Section 7.3 are Likhitha's own write-up; they were independently verified against the training script's output before being added here, and match exactly. Sections 7.1, 7.2, 7.4, and 7.5 remain assembled from the code and its output, and Likhitha is welcome to add any additional context on the model development process that isn't visible from the code alone, time permitting.
+> **Note:** This section resolves the open question noted in Section 6.2 about a mismatch between the preprocessing stage's feature set and the final model's feature set. The training script confirms the final model uses exactly the 22 features and 3 categorical encoders described here, matching `predictor.py` exactly (Section 6.2 has been updated to reflect this as confirmed). The model comparison numbers and reasoning in Section 7.3 are Likhitha's own write-up; they were independently verified against the training script's output before being added here, and match exactly. Sections 7.1, 7.2, 7.4, and 7.5 remain assembled from the code and its output, and Likhitha is welcome to add any additional context on the model development process that isn't visible from the code alone, time permitting.
